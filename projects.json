@@ -300,6 +300,38 @@
         "archived": false,
         "updated": "2026-11-21"
       }
+    },
+    {
+      "name": "Qareeb",
+      "url": "https://github.com/ABDULLAH-AMJID/Qareeb",
+      "flag": "Open source",
+      "role": "Software project",
+      "summary": "Open-source project on GitHub.",
+      "detail": "",
+      "tags": [],
+      "_live": {
+        "stars": 0,
+        "language": null,
+        "archived": false,
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "name": "PulseLens",
+      "url": "https://github.com/ABDULLAH-AMJID/PulseLens",
+      "flag": "Mobile / Android",
+      "role": "Kotlin project",
+      "summary": "Open-source project on GitHub.",
+      "detail": "",
+      "tags": [
+        "Kotlin"
+      ],
+      "_live": {
+        "stars": 0,
+        "language": "Kotlin",
+        "archived": false,
+        "updated": "2026-12-14"
+      }
     }
   ]
 }
