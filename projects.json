@@ -308,10 +308,12 @@
       "role": "Software project",
       "summary": "Open-source project on GitHub.",
       "detail": "",
-      "tags": [],
+      "tags": [
+        "HTML"
+      ],
       "_live": {
         "stars": 0,
-        "language": null,
+        "language": "HTML",
         "archived": false,
         "updated": "2026-12-14"
       }
