@@ -334,6 +334,23 @@
         "archived": false,
         "updated": "2026-12-14"
       }
+    },
+    {
+      "name": "AudioBridge",
+      "url": "https://github.com/ABDULLAH-AMJID/AudioBridge",
+      "flag": "Mobile / Android",
+      "role": "Kotlin project",
+      "summary": "Open-source project on GitHub.",
+      "detail": "",
+      "tags": [
+        "Kotlin"
+      ],
+      "_live": {
+        "stars": 0,
+        "language": "Kotlin",
+        "archived": false,
+        "updated": "2026-12-16"
+      }
     }
   ]
 }
